@@ -1,0 +1,13 @@
+# --- Core Machine Learning ---
+torch>=2.0.0      # PyTorch for building and training the neural network
+tokenizers>=0.15.0 # Hugging Face library for the BPE tokenizer
+
+# --- Backend API (FastAPI) ---
+fastapi>=0.100.0  # The framework for building the API
+uvicorn>=0.23.0   # The server that runs the FastAPI application
+pydantic>=2.0.0   # Enforces data types for the API requests
+
+# --- Frontend UI (BartBot) ---
+streamlit>=1.25.0 # The framework for the interactive chat interface
+requests>=2.31.0  # Allows Streamlit to send messages to the FastAPI server
+numpy
